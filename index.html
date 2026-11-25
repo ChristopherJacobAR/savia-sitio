@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salud femenina en fase piloto · SAVIA</title>
+<meta name="description" content="SAVIA: prototipo académico de salud femenina. Aviso de privacidad y soporte.">
+
+<style>
+:root{
+  --bg:#FDF9F6;--surface:#FFFFFF;--border:#F1E6EA;--text:#27334D;--muted:#7B8090;
+  --accent:#E98BA6;--accent-soft:#F8E5EB;--warn:#C38B49;--warn-soft:#F7EBDB;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#16141B;--surface:#211E27;--border:#3A3442;--text:#F4EEF1;--muted:#A9A3B3;
+  --accent:#EE9AB2;--accent-soft:#3A2630;--warn:#D8A76A;--warn-soft:#33291D;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+  "Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+header{border-top:6px solid var(--accent);background:var(--surface);border-bottom:1px solid var(--border)}
+.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-block:14px}
+.brand{font-weight:700;font-size:1.25rem;letter-spacing:.06em;color:var(--text);text-decoration:none}
+nav a{color:var(--text);margin-left:16px}nav a:first-child{margin-left:0}
+nav a[aria-current=page]{font-weight:600;text-decoration-color:var(--accent);text-decoration-thickness:3px}
+main{padding-block:28px 48px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 8px}h2{font-size:1.2rem;margin:32px 0 8px}
+a{color:var(--text);text-underline-offset:3px}
+.meta{color:var(--muted);margin-top:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:20px 0}
+.card.soft{background:var(--accent-soft);border-color:transparent}
+.card.warn{background:var(--warn-soft);border-color:transparent}
+.draft{background:var(--warn);color:#fff;text-align:center;padding:8px 16px;font-weight:600}
+ol.toc{padding-left:1.2rem}ol.toc li{margin:2px 0}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;padding-block:20px 32px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><a class="brand" href="./">SAVIA</a><nav aria-label="Secciones"><a href="./" aria-current="page">Inicio</a><a href="./privacidad/">Aviso de privacidad</a><a href="./soporte/">Soporte</a></nav></div></header>
+<main class="wrap">
+
+<h1>SAVIA</h1>
+<p class="meta">Prototipo académico de salud femenina, en fase piloto con un grupo pequeño de voluntarias mayores de 18 años.</p>
+<div class="card">
+<p>SAVIA te ayuda a llevar tu ciclo, tus síntomas y tus estudios de laboratorio, a entenderlos en lenguaje sencillo y a
+compartirlos con las médicas y los médicos que tú autorices.</p>
+</div>
+<div class="card warn">
+<p><strong>SAVIA no diagnostica ni indica medicamentos.</strong> Las estimaciones del ciclo no son un método
+anticonceptivo. Si tienes una emergencia, llama al 911.</p>
+</div>
+<h2>Información</h2>
+<ul>
+<li><a href="privacidad/">Aviso de privacidad</a>: qué datos tratamos, para qué y cómo ejercer tus derechos.</li>
+<li><a href="soporte/">Soporte</a>: contacto, reportar un error y eliminar tu cuenta.</li>
+</ul>
+
+</main>
+<footer><div class="wrap">SAVIA · prototipo académico de salud femenina en fase piloto. No sustituye la atención médica.
+Contacto: <a href="mailto:chrisjacobar1@gmail.com">chrisjacobar1@gmail.com</a>.</div></footer>
+</body>
+</html>

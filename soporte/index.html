@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soporte · SAVIA</title>
+<meta name="description" content="Soporte de SAVIA: contacto, errores, eliminar tu cuenta y emergencias.">
+
+<style>
+:root{
+  --bg:#FDF9F6;--surface:#FFFFFF;--border:#F1E6EA;--text:#27334D;--muted:#7B8090;
+  --accent:#E98BA6;--accent-soft:#F8E5EB;--warn:#C38B49;--warn-soft:#F7EBDB;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#16141B;--surface:#211E27;--border:#3A3442;--text:#F4EEF1;--muted:#A9A3B3;
+  --accent:#EE9AB2;--accent-soft:#3A2630;--warn:#D8A76A;--warn-soft:#33291D;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+  "Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+header{border-top:6px solid var(--accent);background:var(--surface);border-bottom:1px solid var(--border)}
+.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-block:14px}
+.brand{font-weight:700;font-size:1.25rem;letter-spacing:.06em;color:var(--text);text-decoration:none}
+nav a{color:var(--text);margin-left:16px}nav a:first-child{margin-left:0}
+nav a[aria-current=page]{font-weight:600;text-decoration-color:var(--accent);text-decoration-thickness:3px}
+main{padding-block:28px 48px}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 8px}h2{font-size:1.2rem;margin:32px 0 8px}
+a{color:var(--text);text-underline-offset:3px}
+.meta{color:var(--muted);margin-top:0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:20px 0}
+.card.soft{background:var(--accent-soft);border-color:transparent}
+.card.warn{background:var(--warn-soft);border-color:transparent}
+.draft{background:var(--warn);color:#fff;text-align:center;padding:8px 16px;font-weight:600}
+ol.toc{padding-left:1.2rem}ol.toc li{margin:2px 0}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;padding-block:20px 32px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><a class="brand" href="../">SAVIA</a><nav aria-label="Secciones"><a href="../">Inicio</a><a href="../privacidad/">Aviso de privacidad</a><a href="../soporte/" aria-current="page">Soporte</a></nav></div></header>
+<main class="wrap">
+
+<h1>Soporte</h1>
+<div class="card warn">
+<p><strong>SAVIA no atiende emergencias.</strong> Si estás en peligro o tienes una urgencia médica, llama al
+<strong>911</strong>. Si necesitas hablar con alguien, la Línea de la Vida atiende las 24 horas, gratis, en el
+<strong><a href="tel:8009112000">800 911 2000</a></strong>.</p>
+</div>
+<h2>Contacto</h2>
+<p>Escríbenos a <a href="mailto:chrisjacobar1@gmail.com">chrisjacobar1@gmail.com</a> y te respondemos lo antes posible. No envíes resultados de estudios ni datos de salud
+por correo: compártelos dentro de la app.</p>
+<h2>Reportar un error</h2>
+<p>Si instalaste SAVIA con TestFlight, abre la app TestFlight, entra a SAVIA y usa la opción para enviar comentarios;
+puedes adjuntar capturas de pantalla. También puedes escribirnos con lo que hiciste y lo que esperabas que pasara.</p>
+<h2>Descargar o corregir tus datos</h2>
+<p>En la app: Perfil › Exportar mis datos. Puedes corregir tus registros desde cada pantalla.</p>
+<h2>Eliminar tu cuenta</h2>
+<p>En la app: Perfil › Cuenta y privacidad › Eliminar mi cuenta. Tus datos se bloquean de inmediato y se suprimen en un
+máximo de 90 días, como explica el <a href="../privacidad/#s8">aviso de privacidad</a>. Si ya no tienes la app,
+escríbenos desde el correo de tu cuenta.</p>
+<h2>Para médicas y médicos</h2>
+<p>Regístrate en SAVIA Médico con tu cédula profesional. Una persona del equipo la revisa en el registro público de la
+SEP antes de activar tu cuenta; mientras tanto no verás pacientes.</p>
+<h2>Retirar el acceso a un médico</h2>
+<p>En la app: Perfil › Consentimientos. El médico deja de ver tus datos en ese momento.</p>
+
+</main>
+<footer><div class="wrap">SAVIA · prototipo académico de salud femenina en fase piloto. No sustituye la atención médica.
+Contacto: <a href="mailto:chrisjacobar1@gmail.com">chrisjacobar1@gmail.com</a>.</div></footer>
+</body>
+</html>
